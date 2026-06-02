@@ -1,0 +1,6 @@
+{
+  "name": "knu",
+  "version": "0.1.0",
+  "description": "Keunwoo's workflow slash commands (issue planning, commit, PR, merge, AC review, CI-failure fix).",
+  "author": { "name": "Keunwoo Park" }
+}
