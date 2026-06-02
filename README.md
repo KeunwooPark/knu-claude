@@ -25,7 +25,7 @@ that can't be derived — chiefly the **base branch** and optional labels.
 ## Install in any repo
 
 ```
-/plugin marketplace add <git-url-or-owner/repo of this plugin>
+/plugin marketplace add KeunwooPark/knu-claude
 /plugin install knu@knu
 ```
 
